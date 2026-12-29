@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Angrajkarn/Angrajkarn/main/assets/karn-banner.svg" width="100%" alt="Karn Kumar · AI and full-stack engineer · Bengaluru, India" />
+<img src="https://raw.githubusercontent.com/Angrajkarn/Angrajkarn/main/assets/karn-banner.svg?v=3" width="100%" alt="Karn Kumar · AI · Machine Learning · Data Science · Full-Stack · Bengaluru, India" />
 
 <p align="center">
   <a href="#machine-learning"><strong>Machine learning</strong></a> &nbsp; · &nbsp;
